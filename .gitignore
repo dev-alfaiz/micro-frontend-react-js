@@ -1,4 +1,5 @@
 node_modules/
+.git-submodule-backups/
 **/dist/
 *.log
 package-lock.json
