@@ -1,0 +1,11 @@
+node_modules/
+**/dist/
+*.log
+package-lock.json
+npm-debug.log*
+.DS_Store
+*.tgz
+*.bak
+*.tmp
+*.swp
+__pycache__/
